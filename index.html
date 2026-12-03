@@ -1,0 +1,412 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Workspace Hero - Task 23</title>
+
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+
+    <!-- Custom Animation -->
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    animation: {
+                        float: "float 4s ease-in-out infinite",
+                        "float-slow": "float 6s ease-in-out infinite",
+                    },
+                    keyframes: {
+                        float: {
+                            "0%, 100%": {
+                                transform: "translateY(0)"
+                            },
+                            "50%": {
+                                transform: "translateY(-12px)"
+                            },
+                        },
+                    },
+                },
+            },
+        };
+    </script>
+</head>
+
+<body class="bg-white text-slate-900">
+
+    <!-- Navbar -->
+    <nav class="sticky top-0 z-50 border-b border-orange-100 bg-white/90 backdrop-blur-md">
+
+        <div class="mx-auto flex max-w-7xl items-center justify-between px-6 py-5">
+
+            <a href="#" class="text-2xl font-bold">
+                <span class="text-orange-500">+</span> Project
+            </a>
+
+            <div class="hidden items-center gap-9 text-sm font-medium text-slate-600 md:flex">
+
+                <a href="#product" class="transition hover:text-orange-500">Product</a>
+
+                <a href="#solutions" class="transition hover:text-orange-500">Solutions</a>
+
+                <a href="#resources" class="transition hover:text-orange-500">Resources</a>
+
+                <a href="#pricing" class="transition hover:text-orange-500">Pricing</a>
+
+            </div>
+
+            <div class="flex items-center gap-5">
+
+                <a href="#login" class="hidden text-sm font-semibold sm:block">
+                    Log in
+                </a>
+
+                <button class="rounded-full bg-orange-500 px-6 py-3 text-sm font-semibold text-white shadow-md shadow-orange-200 transition hover:bg-orange-600">
+                    Get AI free →
+                </button>
+
+            </div>
+
+        </div>
+    </nav>
+
+
+    <!-- Hero Section -->
+    <section class="relative overflow-hidden bg-gradient-to-b from-orange-100 via-orange-50 to-white px-6 pb-36 pt-24 text-center md:pt-32">
+
+        <div class="mx-auto max-w-4xl">
+
+            <div class="mb-7 inline-flex items-center gap-2 rounded-full border border-orange-200 bg-white/70 px-4 py-2 text-sm font-medium text-orange-600">
+
+                <span class="h-2 w-2 rounded-full bg-orange-500"></span>
+
+                Your workspace, powered by AI
+
+            </div>
+
+
+            <h1 class="text-5xl font-bold leading-tight tracking-tight md:text-7xl">
+
+                Write, plan, share.
+                <br>
+                With AI at your side.
+
+            </h1>
+
+
+            <p class="mx-auto mt-7 max-w-2xl text-base leading-8 text-slate-600 md:text-lg">
+
+                Bring your team's work together in one place. Plan projects,
+                manage tasks and collaborate with AI that helps you get more done.
+
+            </p>
+
+
+            <!-- CTA Buttons -->
+            <div class="relative mt-9 flex flex-col items-center justify-center gap-4 sm:flex-row">
+
+                <button class="relative rounded-full bg-orange-500 py-4 pl-8 pr-14 font-semibold text-white shadow-lg shadow-orange-200 transition hover:-translate-y-1 hover:bg-orange-600">
+
+                    Get AI free
+
+                    <span class="absolute right-6 top-1/2 -translate-y-1/2">
+                        →
+                    </span>
+
+                </button>
+
+
+                <button class="relative rounded-full border border-slate-300 bg-white px-8 py-4 font-semibold text-slate-800 transition hover:-translate-y-1 hover:border-orange-400">
+
+                    Request a demo
+
+                </button>
+
+            </div>
+
+        </div>
+
+
+        <!-- Dashboard Preview -->
+        <div id="product" class="relative mx-auto mt-24 max-w-5xl text-left">
+
+
+            <!-- Tasks Card -->
+            <div class="absolute -left-4 top-16 z-20 hidden animate-float rounded-2xl border border-slate-100 bg-white p-5 shadow-2xl shadow-slate-200/70 md:block lg:-left-16">
+
+                <div class="flex items-center gap-3">
+
+                    <div class="flex h-10 w-10 items-center justify-center rounded-xl bg-orange-100 text-xl">
+                        ✓
+                    </div>
+
+                    <div>
+                        <p class="text-sm font-semibold">Tasks</p>
+                        <p class="text-xs text-slate-400">Daily progress</p>
+                    </div>
+
+                </div>
+
+                <p class="mt-4 text-2xl font-bold">12 tasks</p>
+
+                <p class="text-sm text-green-600">completed today</p>
+
+            </div>
+
+
+            <!-- Project Status Card -->
+            <div class="absolute -right-4 top-24 z-20 hidden animate-float-slow rounded-2xl border border-slate-100 bg-white p-5 shadow-2xl shadow-slate-200/70 md:block lg:-right-16">
+
+                <p class="text-sm font-semibold text-slate-500">
+                    Project Status
+                </p>
+
+                <div class="mt-3 flex items-center gap-2">
+
+                    <span class="h-3 w-3 rounded-full bg-green-500"></span>
+
+                    <span class="text-xl font-bold">On Track</span>
+
+                </div>
+
+                <p class="mt-2 text-xs text-slate-400">
+                    Everything is going well
+                </p>
+
+            </div>
+
+
+            <!-- Dashboard Main Box -->
+            <div class="overflow-hidden rounded-2xl border border-slate-200 bg-white shadow-2xl shadow-orange-200/50 md:rounded-3xl">
+
+
+                <!-- Dashboard Header -->
+                <div class="flex items-center justify-between border-b border-slate-100 px-5 py-4 md:px-8">
+
+                    <div class="flex items-center gap-2">
+
+                        <span class="flex h-8 w-8 items-center justify-center rounded-lg bg-orange-500 font-bold text-white">
+                            +
+                        </span>
+
+                        <span class="font-bold">Workspace</span>
+
+                    </div>
+
+
+                    <div class="flex items-center gap-2">
+
+                        <span class="h-8 w-8 rounded-full bg-orange-100"></span>
+
+                        <span class="hidden text-sm font-medium sm:block">
+                            My Team
+                        </span>
+
+                    </div>
+
+                </div>
+
+
+                <!-- Dashboard Content -->
+                <div class="grid min-h-[400px] grid-cols-1 md:grid-cols-[190px_1fr]">
+
+
+                    <!-- Sidebar -->
+                    <aside class="hidden border-r border-slate-100 p-5 md:block">
+
+                        <p class="mb-5 text-xs font-semibold uppercase tracking-wider text-slate-400">
+                            Workspace
+                        </p>
+
+                        <div class="space-y-4 text-sm">
+
+                            <p class="rounded-lg bg-orange-50 p-3 font-semibold text-orange-600">
+                                ◈ Overview
+                            </p>
+
+                            <p class="text-slate-500">▣ My Tasks</p>
+
+                            <p class="text-slate-500">▤ Projects</p>
+
+                            <p class="text-slate-500">◉ Calendar</p>
+
+                            <p class="text-slate-500">⚙ Settings</p>
+
+                        </div>
+
+                    </aside>
+
+
+                    <!-- Main Dashboard -->
+                    <main class="p-5 md:p-8">
+
+                        <div class="flex flex-wrap items-center justify-between gap-3">
+
+                            <div>
+
+                                <h2 class="text-xl font-bold md:text-2xl">
+                                    Good morning, Alex 👋
+                                </h2>
+
+                                <p class="mt-1 text-sm text-slate-400">
+                                    Here's what's happening today.
+                                </p>
+
+                            </div>
+
+                            <button class="rounded-lg bg-slate-900 px-4 py-2 text-xs font-semibold text-white">
+                                + New Task
+                            </button>
+
+                        </div>
+
+
+                        <!-- Statistics -->
+                        <div class="mt-7 grid grid-cols-2 gap-3 md:grid-cols-3">
+
+
+                            <div class="rounded-xl border border-slate-100 bg-slate-50 p-4">
+
+                                <p class="text-xs text-slate-400">Total Tasks</p>
+
+                                <p class="mt-2 text-2xl font-bold">48</p>
+
+                                <p class="mt-1 text-xs text-green-600">
+                                    ↑ 12% this week
+                                </p>
+
+                            </div>
+
+
+                            <div class="rounded-xl border border-slate-100 bg-slate-50 p-4">
+
+                                <p class="text-xs text-slate-400">Completed</p>
+
+                                <p class="mt-2 text-2xl font-bold">32</p>
+
+                                <p class="mt-1 text-xs text-green-600">
+                                    Great progress
+                                </p>
+
+                            </div>
+
+
+                            <div class="col-span-2 rounded-xl border border-slate-100 bg-slate-50 p-4 md:col-span-1">
+
+                                <p class="text-xs text-slate-400">In Progress</p>
+
+                                <p class="mt-2 text-2xl font-bold">16</p>
+
+                                <p class="mt-1 text-xs text-orange-500">
+                                    Keep it going
+                                </p>
+
+                            </div>
+
+                        </div>
+
+
+                        <!-- Recent Tasks -->
+                        <div class="mt-6 rounded-xl border border-slate-100 p-4">
+
+                            <div class="mb-5 flex items-center justify-between">
+
+                                <h3 class="font-bold">Recent Tasks</h3>
+
+                                <span class="text-xs font-medium text-orange-500">
+                                    View all
+                                </span>
+
+                            </div>
+
+
+                            <div class="flex items-center justify-between border-t border-slate-100 py-3">
+
+                                <span class="text-sm font-medium">
+                                    Design homepage
+                                </span>
+
+                                <span class="rounded-full bg-green-50 px-3 py-1 text-xs text-green-600">
+                                    Completed
+                                </span>
+
+                            </div>
+
+
+                            <div class="flex items-center justify-between border-t border-slate-100 py-3">
+
+                                <span class="text-sm font-medium">
+                                    Update project plan
+                                </span>
+
+                                <span class="rounded-full bg-orange-50 px-3 py-1 text-xs text-orange-600">
+                                    In progress
+                                </span>
+
+                            </div>
+
+
+                            <div class="flex items-center justify-between border-t border-slate-100 py-3">
+
+                                <span class="text-sm font-medium">
+                                    Team meeting
+                                </span>
+
+                                <span class="rounded-full bg-green-50 px-3 py-1 text-xs text-green-600">
+                                    Completed
+                                </span>
+
+                            </div>
+
+                        </div>
+
+                    </main>
+
+                </div>
+
+            </div>
+
+
+            <!-- Team Activity Card -->
+            <div class="absolute -bottom-12 left-1/2 z-30 hidden -translate-x-1/2 animate-float items-center gap-3 rounded-2xl border border-slate-100 bg-white px-6 py-4 shadow-2xl shadow-slate-300/70 sm:flex">
+
+                <div class="flex -space-x-2">
+
+                    <span class="h-9 w-9 rounded-full border-2 border-white bg-orange-200"></span>
+
+                    <span class="h-9 w-9 rounded-full border-2 border-white bg-blue-200"></span>
+
+                    <span class="h-9 w-9 rounded-full border-2 border-white bg-purple-200"></span>
+
+                </div>
+
+                <div>
+
+                    <p class="text-sm font-bold">Team Activity</p>
+
+                    <p class="text-xs text-green-600">+5 online</p>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- Chat Widget -->
+    <button
+        class="fixed bottom-6 right-6 z-50 flex h-14 w-14 items-center justify-center rounded-full bg-orange-500 text-2xl text-white shadow-xl shadow-orange-300 transition hover:scale-110 hover:bg-orange-600"
+        aria-label="Open chat">
+
+        ✦
+
+    </button>
+
+</body>
+</html>
